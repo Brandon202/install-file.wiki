@@ -1,0 +1,1 @@
+This is a cool thing that I decided to do when the idea popped up in my head. But I can never seem to figure out how to make the duration to 10 seconds without messing anything else up!
